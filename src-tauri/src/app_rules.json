@@ -1,0 +1,30 @@
+[
+  {
+    "id": "mail",
+    "label": "Mail",
+    "default_action_id": "reply",
+    "executables": ["outlook.exe", "olk.exe", "thunderbird.exe"],
+    "title_keywords": ["outlook", "mail", "inbox", "compose"]
+  },
+  {
+    "id": "chat",
+    "label": "Chat",
+    "default_action_id": "reply",
+    "executables": ["slack.exe", "teams.exe", "discord.exe", "telegram.exe", "wechat.exe", "line.exe"],
+    "title_keywords": ["slack", "teams", "discord", "telegram", "chat", "message"]
+  },
+  {
+    "id": "editor",
+    "label": "Editor",
+    "default_action_id": "continue",
+    "executables": ["code.exe", "devenv.exe", "notepad.exe", "notepad++.exe", "idea64.exe", "clion64.exe", "pycharm64.exe"],
+    "title_keywords": ["visual studio code", "visual studio", "notepad", "editor", ".rs", ".tsx", ".md"]
+  },
+  {
+    "id": "browser",
+    "label": "Browser",
+    "default_action_id": "continue",
+    "executables": ["chrome.exe", "msedge.exe", "firefox.exe", "brave.exe", "opera.exe"],
+    "title_keywords": ["google chrome", "microsoft edge", "firefox", "browser"]
+  }
+]

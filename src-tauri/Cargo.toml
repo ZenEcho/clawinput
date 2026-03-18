@@ -1,0 +1,29 @@
+[package]
+name = "clawinput"
+version = "0.4.0"
+description = "ClawInput desktop AI writing assistant"
+authors = ["Codex"]
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+tauri-build = { version = "2.5.6", features = [] }
+
+[dependencies]
+async-trait = "0.1.89"
+reqwest = { version = "0.12.24", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+tauri = { version = "2.10.3", features = [] }
+time = { version = "0.3.44", features = ["formatting"] }
+uuid = { version = "1.18.1", features = ["v4"] }
+windows = { version = "0.62.2", features = [
+  "Win32_Foundation",
+  "Win32_System_DataExchange",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_System_Ole",
+  "Win32_System_Threading",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging"
+] }

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "rewrite_formal",
+    "label": "Make Formal",
+    "prompt": "Rewrite the following text in a formal and professional tone."
+  },
+  {
+    "id": "rewrite_casual",
+    "label": "Make Casual",
+    "prompt": "Rewrite the following text in a casual and friendly tone."
+  },
+  {
+    "id": "summarize",
+    "label": "Summarize",
+    "prompt": "Summarize the following text concisely."
+  },
+  {
+    "id": "translate_en",
+    "label": "Translate to English",
+    "prompt": "Translate the following text into natural English."
+  }
+]

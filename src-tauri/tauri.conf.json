@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ClawInput",
+  "version": "0.4.0",
+  "identifier": "com.demo.clawinput",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "beforeBuildCommand": "pnpm build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "ClawInput",
+        "width": 1040,
+        "height": 1220,
+        "minWidth": 900,
+        "minHeight": 1220,
+        "visible": false,
+        "center": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": true,
+        "focus": true
+      },
+      {
+        "label": "suggestion",
+        "title": "ClawInput Suggestions",
+        "width": 520,
+        "height": 430,
+        "minWidth": 460,
+        "minHeight": 360,
+        "visible": false,
+        "center": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": false,
+        "focus": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": false
+  }
+}

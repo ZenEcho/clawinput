@@ -1,0 +1,22 @@
+[
+  {
+    "id": "continue",
+    "label": "Continue",
+    "prompt": "Continue writing the user's text naturally in the same language and tone. Keep it concise and context-aware."
+  },
+  {
+    "id": "shorter",
+    "label": "Make Shorter",
+    "prompt": "Rewrite the text to be shorter and clearer while preserving meaning, tone, and intent."
+  },
+  {
+    "id": "professional",
+    "label": "Make Professional",
+    "prompt": "Rewrite the text in a more professional, polished, and confident tone while preserving the user's intent."
+  },
+  {
+    "id": "reply",
+    "label": "Suggest Reply",
+    "prompt": "Write a natural and context-appropriate reply to the following message. Offer a send-ready response."
+  }
+]
